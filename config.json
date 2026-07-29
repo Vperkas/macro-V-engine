@@ -1,0 +1,28 @@
+{
+  "teclaAtiv0": "r",
+  "teclaTeleporte": "r",
+  "teclaComb0": "x",
+  "teclaAtiv1": "g",
+  "teclaAtivXB2": "f",
+  "checkX": 770,
+  "checkY": 614,
+  "tpSuccessColor": [
+    1,
+    1,
+    1
+  ],
+  "custom_macros": [
+    {
+      "name": "teste fz",
+      "activation_key": "k",
+      "keys": [
+        "f",
+        "z"
+      ],
+      "loops": 5,
+      "delay_ms": 6,
+      "pixel_check": null,
+      "enabled": true
+    }
+  ]
+}
